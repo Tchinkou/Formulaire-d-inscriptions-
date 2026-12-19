@@ -1,5 +1,9 @@
 # Formulaire d'inscription (Supabase)
 
+Formulaire d'inscription en ligne avec un tableau d'administration pour suivre les inscrits.
+
+**Formulaire en ligne :** https://tchinkou.github.io/Formulaire-d-inscriptions-/
+
 Deux pages web statiques :
 
 - `index.html` : le formulaire public (nom, prénom, téléphone, email facultatif, statut).
